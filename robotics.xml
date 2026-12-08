@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<roboticsEducation>
+  <websiteName>RoboLearn</websiteName>
+  <topic>Robotics Education</topic>
+  <robotTypes>
+    <robot><name>Industrial Robot</name><use>Manufacturing and assembly</use></robot>
+    <robot><name>Humanoid Robot</name><use>Human interaction and assistance</use></robot>
+    <robot><name>Medical Robot</name><use>Healthcare support</use></robot>
+    <robot><name>Mobile Robot</name><use>Navigation and transportation</use></robot>
+    <robot><name>Educational Robot</name><use>Learning coding and electronics</use></robot>
+  </robotTypes>
+  <components>
+    <component><name>Sensor</name><function>Collects information from surroundings</function></component>
+    <component><name>Controller</name><function>Processes data and sends commands</function></component>
+    <component><name>Motor</name><function>Produces movement</function></component>
+    <component><name>Battery</name><function>Supplies electrical energy</function></component>
+  </components>
+</roboticsEducation>
